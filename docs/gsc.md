@@ -2,16 +2,16 @@
 
 ## Identificação e controle do documento
 
-| Campo | Valor |
-|---|---|
-| Projeto | Use Count Me |
-| Repositório | https://github.com/Thiago130126/UseCountME |
-| Responsável pelo projeto | Thiago Canal |
-| Responsável pela GCS | Thiago Canal |
-| Versão deste plano | 1.0 — proposta inicial |
-| Data | 9 de novembro de 2026 |
-| Situação | Proposta para revisão e aprovação |
-| Revisor do plano | Thiago Canal |
+| Campo                    | Valor                                      |
+| ------------------------ | ------------------------------------------ |
+| Projeto                  | Use Count Me                               |
+| Repositório              | https://github.com/Thiago130126/UseCountME |
+| Responsável pelo projeto | Thiago Canal                               |
+| Responsável pela GCS     | Thiago Canal                               |
+| Versão deste plano       | 1.0 — proposta inicial                     |
+| Data                     | 9 de novembro de 2026                      |
+| Situação                 | Proposta para revisão e aprovação          |
+| Revisor do plano         | Thiago Canal                               |
 
 > Este plano registra o estado conhecido do projeto e define o processo de configuração pretendido. A publicação deste arquivo, por si só, não altera as configurações de proteção, permissões, ambientes ou implantação no GitHub. Os itens identificados como “a configurar” só serão considerados implementados depois de configurados e verificados na plataforma.
 
@@ -35,32 +35,30 @@ Os scripts atualmente declarados em `package.json` incluem `npm run lint`, `npm 
 
 Os itens de configuração (IC) são os arquivos ou conjuntos de arquivos que precisam ser identificados e controlados. A estrutura observada e os principais ICs são:
 
-| Código | Item de configuração | Exemplos no repositório |
-|---|---|---|
-| IC-01 | Aplicação e rotas | `app/`, incluindo páginas e layouts |
-| IC-02 | Componentes reutilizáveis e lógica auxiliar | `components/` |
-| IC-03 | Internacionalização | `i18n/`, `messages/`, `middleware.ts` |
-| IC-04 | Recursos e metadados da aplicação | `public/`, `app/robots.ts`, `app/sitemap.ts` |
-| IC-05 | Dependências e comandos npm | `package.json`, `package-lock.json` |
-| IC-06 | Build e implantação em contêiner | `Dockerfile`, `docker-compose.yml`, `nginx/nginx.conf`, `.dockerignore` |
-| IC-07 | Configuração de compilação e qualidade | `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `postcss.config.mjs` |
-| IC-08 | Documentação do projeto e da GCS | `README.md`, este plano e documentos futuros em `docs/` |
-| IC-09 | Automação de CI/CD | Workflows futuros em `.github/workflows/` |
-| IC-10 | Configuração dos ambientes | `staging`, `production`, variáveis e segredos guardados na plataforma, não no Git |
+| Código | Item de configuração                        | Exemplos no repositório                                                           |
+| ------ | ------------------------------------------- | --------------------------------------------------------------------------------- |
+| IC-01  | Aplicação e rotas                           | `app/`, incluindo páginas e layouts                                               |
+| IC-02  | Componentes reutilizáveis e lógica auxiliar | `components/`                                                                     |
+| IC-03  | Internacionalização                         | `i18n/`, `messages/`, `middleware.ts`                                             |
+| IC-04  | Recursos e metadados da aplicação           | `public/`, `app/robots.ts`, `app/sitemap.ts`                                      |
+| IC-05  | Dependências e comandos npm                 | `package.json`, `package-lock.json`                                               |
+| IC-06  | Build e implantação em contêiner            | `Dockerfile`, `docker-compose.yml`, `nginx/nginx.conf`, `.dockerignore`           |
+| IC-07  | Configuração de compilação e qualidade      | `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `postcss.config.mjs`      |
+| IC-08  | Documentação do projeto e da GCS            | `README.md`, este plano e documentos futuros em `docs/`                           |
+| IC-09  | Automação de CI/CD                          | Workflows futuros em `.github/workflows/`                                         |
+| IC-10  | Configuração dos ambientes                  | `staging`, `production`, variáveis e segredos guardados na plataforma, não no Git |
 
 Cada mudança em um IC deve ser rastreável a uma issue, tarefa ou justificativa registrada no pull request. Arquivos gerados, dependências e configurações necessárias à reprodução do build devem permanecer versionados conforme a função de cada ferramenta. Segredos, tokens, senhas, chaves privadas e arquivos locais de ambiente nunca devem ser commitados.
 
 ## 5. Papéis e responsabilidades
 
-| Papel | Responsabilidade | Responsável atual |
-|---|---|---|
-| Responsável pelo projeto e pela GCS | Manter este plano, definir baselines, organizar releases e garantir os registros de mudança | Thiago Canal |
-| Desenvolvedor | Criar branches de trabalho, implementar mudanças, executar verificações e abrir pull requests | Thiago Canal |
-| Par de revisão | Revisar mudanças e aprovar ou solicitar alterações nos pull requests | A definir: nome e usuário GitHub; deve ter acesso de escrita ao repositório |
-| Revisor obrigatório de produção | Aprovar a implantação no ambiente `production` | A definir: conta GitHub de uma pessoa real com acesso apropriado |
-| Usuário/professor avaliador | Consultar o repositório e os registros entregues para a avaliação | A definir, se aplicável |
-
-Uma pessoa pode ocupar mais de um papel, mas o autor de um pull request não deve ser contado como seu próprio revisor. O revisor obrigatório de produção precisa ser uma conta ou equipe real configurada no GitHub.
+| Papel                               | Responsabilidade                                                                              | Responsável atual          |
+| ----------------------------------- | --------------------------------------------------------------------------------------------- | -------------------------- |
+| Responsável pelo projeto e pela GCS | Manter este plano, definir baselines, organizar releases e garantir os registros de mudança   | Thiago Canal               |
+| Desenvolvedor                       | Criar branches de trabalho, implementar mudanças, executar verificações e abrir pull requests | Thiago Canal               |
+| Par de revisão                      | Revisar mudanças e aprovar ou solicitar alterações nos pull requests                          | Eduardo Duarte eduduarte01 |
+| Revisor obrigatório de produção     | Aprovar a implantação no ambiente `production`                                                | eduduarte01                |
+| Professor avaliador                 | Consultar o repositório e os registros entregues para a avaliação                             | Luiz Carlos Camargo        |
 
 ## 6. Convenção de branches e controle de mudanças
 
@@ -128,9 +126,9 @@ Esses pontos são o estado inicial observado, não configurações implementadas
 
 ## 12. Aprovação deste plano
 
-| Aprovação | Nome | Identificação GitHub | Data |
-|---|---|---|---|
-| Responsável pelo projeto | Thiago Canal | `Thiago130126` | 09/11/2026 |
-| Revisor do plano | Thiago Canal | `Thiago130126` | 09/11/2026 |
+| Aprovação                | Nome         | Identificação GitHub | Data       |
+| ------------------------ | ------------ | -------------------- | ---------- |
+| Responsável pelo projeto | Thiago Canal | `Thiago130126`       | 09/11/2026 |
+| Revisor do plano         | Thiago Canal | `Thiago130126`       | 09/11/2026 |
 
 Este plano passa a ser a baseline aprovada de GCS depois de revisado, atualizado nos campos pendentes que forem necessários e integrado ao repositório por pull request.
